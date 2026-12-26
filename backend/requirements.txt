@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+pandas
+numpy
+joblib
+scikit-learn==1.6.1
+faiss-cpu
+fastembed
+langchain-core
+langchain-community
+langchain-text-splitters

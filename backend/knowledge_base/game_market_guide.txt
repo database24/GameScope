@@ -1,0 +1,185 @@
+
+GAMESCOPE: VIDEO GAME MARKET INTELLIGENCE GUIDE
+
+1. PROJECT OVERVIEW
+
+GameScope is a video game market intelligence project.
+It analyzes video game sales, genres, gaming platforms,
+publishers, release years, and review scores.
+
+The project uses data analysis, machine learning, and
+a Retrieval-Augmented Generation (RAG) assistant to
+help users understand the video game market.
+
+2. DATASET INFORMATION
+
+The project uses the Video Game Sales with Ratings
+dataset from Kaggle.
+
+Dataset source:
+https://www.kaggle.com/datasets/rush4ratio/video-game-sales-with-ratings
+
+The dataset contains information about:
+- Game names
+- Gaming platforms
+- Release years
+- Genres
+- Publishers
+- Regional sales
+- Global sales
+- Critic scores
+- User scores
+- Developers
+- Age ratings
+
+3. DATA CLEANING
+
+The dataset was cleaned using Python Pandas.
+
+Cleaning steps included:
+- Removing rows with missing game names or genres.
+- Filling missing publisher names with Unknown.
+- Filling missing developer names with Unknown.
+- Filling missing age ratings with Unknown.
+- Filling missing release years using the median.
+- Converting user scores into numeric values.
+
+The cleaned dataset contains 16,717 rows and 16 columns.
+
+Some critic and user review values remain missing because
+not every game has review information.
+
+4. VIDEO GAME GENRES
+
+The dataset includes genres such as:
+- Action
+- Sports
+- Shooter
+- Role-Playing
+- Platform
+- Racing
+- Misc
+- Fighting
+- Simulation
+- Puzzle
+- Adventure
+- Strategy
+
+Action is the most common genre in the cleaned dataset,
+with 3,370 games.
+
+Sports is the second most common genre,
+with 2,348 games.
+
+5. GAMING PLATFORMS
+
+The dataset includes platforms such as:
+- PlayStation 2 (PS2)
+- Nintendo DS (DS)
+- PlayStation 3 (PS3)
+- Wii
+- Xbox 360
+- PlayStation 4 (PS4)
+- PC
+- Nintendo 3DS
+
+PS2 is the most common platform in the dataset,
+with 2,161 games.
+
+Nintendo DS is the second most common,
+with 2,152 games.
+
+6. SALES INFORMATION
+
+The dataset contains sales information for four regions:
+- North America (NA_Sales)
+- Europe (EU_Sales)
+- Japan (JP_Sales)
+- Other regions (Other_Sales)
+
+Global_Sales represents worldwide sales.
+
+Sales values are measured in millions of units.
+
+The average global sales per game are approximately
+0.533 million units.
+
+The median global sales per game are approximately
+0.17 million units.
+
+The maximum recorded global sales value is
+82.53 million units.
+
+North America has the highest total regional sales,
+followed by Europe, Japan, and Other regions.
+
+7. REVIEW SCORES
+
+Critic_Score represents professional review scores.
+
+User_Score represents player review scores.
+
+User scores were converted into numeric values
+during data cleaning.
+
+The median user score is approximately 7.5.
+
+Not every game has critic or user review information.
+
+8. MACHINE LEARNING MODEL
+
+GameScope uses a Random Forest Regressor
+to estimate global video game sales.
+
+The model uses these input features:
+- Platform
+- Genre
+- Year of release
+- Publisher
+- Critic score
+- User score
+
+The target variable is Global_Sales.
+
+The model uses a training and testing split.
+
+The improved model achieved approximately:
+- MAE: 0.468 million units
+- MSE: 3.735
+- RMSE: 1.933 million units
+- R-squared: 0.096
+
+The model has limited predictive accuracy.
+Its predictions should be treated as estimates,
+not guaranteed sales results.
+
+9. IMPORTANT DATA LIMITATIONS
+
+The dataset contains historical video game information.
+
+Missing review scores may affect analysis and predictions.
+
+Some release years have fewer records than others.
+
+Regional sales values should not be used as input features
+when predicting Global_Sales because they are components
+of the global sales total.
+
+10. PURPOSE OF THE AI ASSISTANT
+
+The GameScope AI Assistant helps users understand:
+- Video game market trends
+- Genre performance
+- Platform popularity
+- Regional sales
+- Game publishers
+- Review scores
+- Dataset information
+- Machine learning predictions
+
+The assistant should provide answers based on the
+available GameScope knowledge base.
+
+If the knowledge base does not contain enough
+information to answer a question, the assistant
+should clearly say that the information is unavailable.
