@@ -327,3 +327,18 @@ GameScope/
 GameScope demonstrates how data science, machine learning, semantic information retrieval, and modern web technologies can be combined to build an interactive video game market intelligence platform.
 
 
+
+## Project Screenshots
+
+### 1. Main Dashboard
+![GameScope Dashboard](dashboard.png)
+
+### 2. Explore Games
+![Explore Games](explore-games.png)
+
+### 3. ML Prediction
+![ML Prediction](prediction.png)
+
+### 4. AI Assistant
+![AI Assistant](ai-assistant.png)
+
